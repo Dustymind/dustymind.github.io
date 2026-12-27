@@ -3,7 +3,7 @@ defaultContentLanguage: zh-cn
 languageCode: zh-CN
 # Hugo configuration file
 baseURL: "https://www.dustymind.cc/"
-title: 後戸の国
+title: 后户之国的边缘节点
 enableGitInfo: true
 
 # import hextra as module
